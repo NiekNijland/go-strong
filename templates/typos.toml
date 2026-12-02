@@ -2,4 +2,4 @@
 # add domain words typos flags wrongly (other languages, brand names), one per line: word = "word"
 
 [files]
-extend-exclude = ["tests/fixtures/**", "go.sum"]
+extend-exclude = ["testdata/**", "go.sum"]
