@@ -137,6 +137,7 @@ linters:
       enabled-tags: [diagnostic, style, performance]
       disabled-checks:
         - hugeParam
+        - unnamedResult
     exhaustive:
       default-signifies-exhaustive: true
     forbidigo:
